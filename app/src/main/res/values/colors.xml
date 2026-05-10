@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Kemic -->
+    <color name="negro">#0F0F0F</color>
+    <color name="negro_suave">#1A1A1A</color>
+    <color name="negro_medio">#252525</color>
+    <color name="dorado">#C9A84C</color>
+    <color name="dorado_claro">#E0C06E</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_oscuro">#666666</color>
+    <color name="gris_medio">#444444</color>
+
+    <!-- Material defaults -->
+    <color name="purple_200">#C9A84C</color>
+    <color name="purple_500">#C9A84C</color>
+    <color name="purple_700">#9A7B2E</color>
+    <color name="teal_200">#C9A84C</color>
+    <color name="teal_700">#9A7B2E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
