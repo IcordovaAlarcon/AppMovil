@@ -1,7 +1,5 @@
 package com.miempresa.oracleapp.model
 
-import com.google.gson.annotations.SerializedName
-
 // --- LOGIN ---
 data class LoginRequest(
     val username: String,

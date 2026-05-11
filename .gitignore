@@ -13,3 +13,14 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Credenciales y variables de entorno
+.env
+*.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Logs de crash
+*.log

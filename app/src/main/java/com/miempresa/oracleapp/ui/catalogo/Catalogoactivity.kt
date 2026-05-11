@@ -12,6 +12,7 @@ import com.google.android.material.snackbar.Snackbar
 import com.miempresa.oracleapp.R
 import com.miempresa.oracleapp.databinding.ActivitycatalogoBinding
 import com.miempresa.oracleapp.network.SessionManager
+import com.miempresa.oracleapp.ui.detalle.DetalleActivity
 import com.miempresa.oracleapp.ui.login.LoginActivity
 
 class CatalogoActivity : AppCompatActivity() {
@@ -138,6 +139,8 @@ class CatalogoActivity : AppCompatActivity() {
     }
 
     private fun abrirDetalle(productoId: Int) {
-        // TODO: implementar pantalla de detalle
+        val intent = Intent(this, DetalleActivity::class.java)
+            .putExtra(DetalleActivity.EXTRA_PRODUCTO_ID, productoId)
+        startActivity(intent)
     }
 }

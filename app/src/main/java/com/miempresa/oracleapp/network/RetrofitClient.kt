@@ -1,5 +1,6 @@
 package com.miempresa.oracleapp.network
 
+import com.miempresa.oracleapp.BuildConfig
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
@@ -12,7 +13,8 @@ object RetrofitClient {
     private const val BASE_URL = "http://10.0.2.2:3000/" // localhost desde emulador
 
     private val loggingInterceptor = HttpLoggingInterceptor().apply {
-        level = HttpLoggingInterceptor.Level.BODY
+        level = if (BuildConfig.DEBUG) HttpLoggingInterceptor.Level.BODY
+                else HttpLoggingInterceptor.Level.NONE
     }
 
     private val okHttpClient = OkHttpClient.Builder()

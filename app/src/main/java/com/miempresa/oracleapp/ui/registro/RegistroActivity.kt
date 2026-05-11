@@ -1,13 +1,11 @@
 package com.miempresa.oracleapp.ui.registro
 
-import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.snackbar.Snackbar
 import com.miempresa.oracleapp.databinding.ActivityRegistroBinding
-import com.miempresa.oracleapp.ui.login.LoginActivity
 
 class RegistroActivity : AppCompatActivity() {
 
@@ -55,11 +53,7 @@ class RegistroActivity : AppCompatActivity() {
                         Snackbar.LENGTH_LONG
                     ).show()
 
-                    // Regresar al login después de 2 segundos
-                    binding.root.postDelayed({
-                        startActivity(Intent(this, LoginActivity::class.java))
-                        finish()
-                    }, 2000)
+                    binding.root.postDelayed({ finish() }, 2000)
                 }
 
                 is RegistroState.Error -> {

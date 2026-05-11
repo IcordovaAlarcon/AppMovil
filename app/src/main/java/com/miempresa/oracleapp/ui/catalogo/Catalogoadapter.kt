@@ -37,7 +37,7 @@ class CatalogoAdapter(
             binding.tvPrecio.text = formatearPrecio(producto.precio)
 
             // Badge "Nuevo" para los primeros 2 productos
-            binding.tvBadge.visibility = if (adapterPosition < 2)
+            binding.tvBadge.visibility = if (bindingAdapterPosition < 2)
                 android.view.View.VISIBLE else android.view.View.GONE
 
             // Cargar imagen con Glide
